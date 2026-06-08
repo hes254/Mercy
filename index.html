@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mercy Njeri ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#ff4d6d);
+color:white;
+overflow-x:hidden;
+}
+
+/* HEARTS */
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:0;
+}
+
+.heart{
+position:absolute;
+animation:float 8s linear infinite;
+opacity:0.5;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh) scale(0);}
+50%{opacity:1;}
+100%{transform:translateY(-10vh) scale(1);}
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:15px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+max-width:1000px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+border-radius:50px;
+padding:12px;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+z-index:1;
+position:relative;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid white;
+box-shadow:0 0 25px #ff4d6d;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+opacity:0.8;
+}
+
+/* SECTION */
+section{
+padding:90px 8%;
+position:relative;
+z-index:1;
+}
+
+.title{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:40px;
+}
+
+/* GRID CARDS (SQUARE) */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.box{
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:25px;
+aspect-ratio:1/1;   /* SQUARE */
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+transition:0.3s;
+}
+
+.box:hover{
+transform:scale(1.05);
+background:rgba(255,255,255,0.18);
+}
+
+/* VIDEO */
+video{
+width:100%;
+border-radius:20px;
+margin-top:20px;
+}
+.video-box{
+    background:rgba(255,255,255,0.12);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+}
+
+.small-video{
+    width:100%;
+    max-width:400px;   /* 👈 controls size */
+    height:auto;
+    border-radius:15px;
+    margin-top:15px;
+}
+/* FOREVER SECTION */
+.forever{
+text-align:center;
+padding:80px 20px;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+position:relative;
+}
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+font-size:1rem;
+cursor:pointer;
+font-weight:bold;
+}
+
+.yes{
+background:#00d26a;
+color:white;
+}
+
+.no{
+background:#ff3b3b;
+color:white;
+position:absolute;
+}
+
+/* MESSAGE POPUP */
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+z-index:2000;
+}
+.close-btn{
+    position:absolute;
+    top:10px;
+    right:15px;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+    color:black;
+    transition:0.3s;
+}
+
+.close-btn:hover{
+    color:red;
+    transform:scale(1.2);
+}
+
+.popup-content{
+    position:relative; /* important so X positions correctly */
+}
+
+.popup-content{
+background:white;
+color:black;
+padding:40px;
+border-radius:20px;
+max-width:400px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- NAV -->
+<nav>
+<ul>
+<li><a href="#home"> Home</a></li>
+<li><a href="#meet">🌹 Meet</a></li>
+<li><a href="#journey">💞 Journey</a></li>
+<li><a href="#video">🎥 Memory</a></li>
+<li><a href="#gallery">📸 Gallery</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<img src="mercy.jpeg">
+<h1>Mercy Njeri ❤️</h1>
+<p>Our story written by God ✨</p>
+</section>
+
+<!-- HOW WE MET -->
+<section id="meet">
+<h2 class="title">🌹 How We Met</h2>
+
+<div class="grid">
+
+<div class="box">🔥 24th April 2026<br>Youth Night Vigil<br>AIC Mwariki</div>
+
+<div class="box">💬 Good vibes all night<br>Laughter & deep talks</div>
+
+<div class="box">📱 Exchanged contacts<br>Connection started</div>
+
+<div class="box">❤️ One thing led to another<br>We became a couple</div>
+
+</div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+<h2 class="title">💞 Love Journey</h2>
+
+<div class="grid">
+
+<div class="box">🌟 First Meeting<br>24 April 2026</div>
+
+<div class="box">📞 Talking Stage<br>Endless calls</div>
+
+<div class="box">💖 Official Love<br>We chose each other</div>
+
+<div class="box">💫 Best Memory<br>Our peaceful walk</div>
+
+</div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+<h2 class="title">🎥 Best Memory</h2>
+
+<div class="video-box">
+    <p>Our beautiful walk together ❤️</p>
+
+    <video controls class="small-video">
+        <source src="walk.mp4" type="video/mp4">
+    </video>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2 class="title">📸 Gallery</h2>
+
+<div class="grid">
+
+<div class="box">📷 Memory 1<img src="image1.jpeg" style="width:100%;border-radius:10px;"></div>
+<div class="box">📷 Memory 2<img src="image2.jpeg" style="width:100%;border-radius:10px;"></div>
+<div class="box">📷 Memory 3<img src="image3.jpeg" style="width:100%;border-radius:10px;"></div>
+<div class="box">📷 Memory 4<img src="mercy.jpeg" style="width:100%;border-radius:10px;"></div>
+
+</div>
+</section>
+
+<!-- FOREVER QUESTION -->
+<section class="forever">
+
+<h2 class="title">💍 One Question...</h2>
+
+<h1>Mercy Njeri, will you be my forever? ❤️</h1>
+
+<div class="buttons">
+
+<button class="btn yes" onclick="showLove()">YES ❤️</button>
+<button class="btn no" id="noBtn">NO 😢</button>
+
+</div>
+
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closeLove()">×</span>
+
+        <h2>❤️ She Said YES! ❤️</h2>
+
+        <p>
+            Mercy Njeri, you just made me the happiest man alive.<br><br>
+            I promise to love you, protect you, and grow with you always.<br><br>
+            — Hesbon Mutisya 💍
+        </p>
+
+    </div>
+</div>
+
+<script>
+
+/* HEARTS */
+function hearts(){
+const h=document.createElement("div");
+h.classList.add("heart");
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(Math.random()*20+10)+"px";
+h.style.animationDuration=(Math.random()*6+4)+"s";
+document.getElementById("hearts").appendChild(h);
+setTimeout(()=>h.remove(),8000);
+}
+setInterval(hearts,300);
+
+/* NO BUTTON RUN AWAY */
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+const x=Math.random()*200-100;
+const y=Math.random()*200-100;
+noBtn.style.transform=`translate(${x}px,${y}px)`;
+});
+
+/* YES POPUP */
+function showLove(){
+document.getElementById("popup").style.display="flex";
+}
+
+</script>
+<script>
+function closeLove(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
